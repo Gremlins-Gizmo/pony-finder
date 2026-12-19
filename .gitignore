@@ -1,0 +1,7 @@
+.venv/
+.venvPony/
+data/
+models/
+**/__pycache__/
+.env
+*.pyc
