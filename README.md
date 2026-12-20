@@ -1,9 +1,8 @@
-```markdown
 # Pony Finder
 
 Projet de vision par ordinateur combinant **classification d'images (CNN)** et **détection d'objets (YOLOv8)**.
 
-## Structure du projet
+## Architecture du projet
 
 ```text
 Pony finder/
@@ -43,11 +42,8 @@ Les dossiers `.venvPony/`, `data/`, `models/`, les caches `__pycache__/` ainsi q
 2. Créer et activer l'environnement virtuel :
    ```bash
    python -m venv .venvPony
-   # Windows (PowerShell)
+
    .venvPony\Scripts\Activate.ps1
-   # Linux / macOS
-   source .venvPony/bin/activate
-   ```
 
 3. Installer les dépendances :
    ```bash
@@ -57,10 +53,11 @@ Les dossiers `.venvPony/`, `data/`, `models/`, les caches `__pycache__/` ainsi q
 ## Utilisation
 
 ### 1. Préparation du dataset (`scripts/`)
-* **Création du dataset :** `python scripts/creation_dataset.py`
-* **Nettoyage :** `python scripts/clean_dataset.py`
-* **Renommage des images :** `python scripts/rename_images.py`
+* **Création du dataset à partir d'un épidose :** `python scripts/creation_dataset.py`
 * **Inspection des similarités :** `python scripts/inspect_similarity.py`
+* **Nettoyage des frames similaire :** `python scripts/clean_dataset.py`
+* **Renommage des images :** `python scripts/rename_images.py`
+
 * **Lecture / vérification :** `python scripts/read_dataset.py`
 
 ### 2. Classification CNN (`src/CNNpony/`)
@@ -74,5 +71,5 @@ Les dossiers `.venvPony/`, `data/`, `models/`, les caches `__pycache__/` ainsi q
 ## Prochaines étapes
 
 * Refactorisation des chemins de fichiers avec `pathlib` pour assurer la portabilité multi-environnement.
-* Intégration complète du module `YOLOpony` et amélioration de la stabilité du modèle CNN.
-```
+* Intégration complète du module `YOLOpony`
+* Amélioration de la stabilité du modèle CNN.
