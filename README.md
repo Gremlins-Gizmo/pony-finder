@@ -20,7 +20,6 @@ Pony finder/
     ├── __init__.py
     ├── CNNpony/          # Pipeline de classification (CNN)
     │   ├── __init__.py
-    │   ├── cnnpony.py
     │   ├── evaluate.py
     │   ├── predict.py
     │   └── train.py
